@@ -3,35 +3,33 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Auxiliary Vehicle Electronics | Leighton Hartwell</title>
+  <title>Auxiliary Vehicle Electronics — Leighton Hartwell</title>
   <link rel="stylesheet" href="style.css" />
   <style>
-    /* Diagrams */
+    /* Interactive Architecture Diagram Styles */
     .arch-wrap {
-      padding: 28px;
-      background: #FFFFFF;
+      padding: 24px;
+      background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      margin-bottom: 44px;
+      margin-bottom: 64px;
     }
-    .arch-header {
+    .arch-top {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 22px;
+      margin-bottom: 20px;
       flex-wrap: wrap;
       gap: 8px;
     }
-    .arch-header h2 {
-      font-size: 18px;
-      font-weight: 700;
+    .arch-top h2 {
+      font-size: 15px;
+      font-weight: 600;
     }
     .arch-hint {
-      font-size: 12px;
-      color: var(--muted);
-      background: #F1F5F9;
-      padding: 4px 12px;
-      border-radius: 999px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      color: var(--text-muted);
     }
     .arch-flow {
       display: grid;
@@ -40,43 +38,39 @@
       gap: 10px;
     }
     .arch-node {
-      border: 2px solid #CBD5E1;
-      border-radius: 10px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
       padding: 14px 12px;
-      background: #F8FAFC;
+      background: #FFFFFF;
       cursor: pointer;
-      transition: all 0.18s ease;
-      text-align: center;
+      transition: all 0.15s ease;
+      text-align: left;
     }
     .arch-node:hover, .arch-node.active {
-      border-color: var(--coral);
-      background: #FFF5F5;
-      transform: translateY(-2px);
-      box-shadow: 0 4px 12px rgba(239, 71, 71, 0.12);
+      border-color: var(--accent);
+      box-shadow: 0 2px 10px rgba(239, 71, 71, 0.08);
     }
     .node-tag {
       display: block;
+      font-family: 'JetBrains Mono', monospace;
       font-size: 10px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--coral);
+      color: var(--accent);
       margin-bottom: 4px;
     }
     .node-title {
-      font-size: 14px;
-      font-weight: 700;
-      line-height: 1.25;
+      font-size: 13.5px;
+      font-weight: 600;
+      line-height: 1.3;
     }
     .node-sub {
       font-size: 12px;
-      color: var(--muted);
-      margin-top: 4px;
+      color: var(--text-muted);
+      margin-top: 2px;
     }
     .arch-arrow {
-      color: #94A3B8;
-      font-weight: 700;
-      font-size: 18px;
+      font-family: 'JetBrains Mono', monospace;
+      color: var(--text-muted);
+      font-size: 14px;
       text-align: center;
     }
     .arch-stack {
@@ -85,27 +79,27 @@
       gap: 10px;
     }
     .arch-inspector {
-      margin-top: 22px;
-      padding: 16px 20px;
-      background: var(--bg-tint);
-      border-left: 4px solid var(--coral);
+      margin-top: 18px;
+      padding: 14px 18px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
       border-radius: 6px;
     }
     .arch-inspector h3 {
-      font-size: 15px;
-      font-weight: 700;
+      font-size: 14px;
+      font-weight: 600;
       margin-bottom: 4px;
     }
     .arch-inspector p {
-      font-size: 14px;
-      color: var(--slate);
+      font-size: 13.5px;
+      color: var(--text-body);
     }
-    /* Lightbox Modal */
     .lightbox {
       display: none;
       position: fixed;
       inset: 0;
-      background: rgba(15, 23, 42, 0.88);
+      background: rgba(17, 17, 17, 0.9);
       z-index: 999;
       align-items: center;
       justify-content: center;
@@ -114,8 +108,8 @@
     .lightbox.open { display: flex; }
     .lightbox img {
       max-width: 92vw;
-      max-height: 84vh;
-      border-radius: 8px;
+      max-height: 85vh;
+      border-radius: 6px;
     }
     @media (max-width: 820px) {
       .arch-flow { grid-template-columns: 1fr; }
@@ -127,53 +121,53 @@
 
   <header class="site-header">
     <div class="nav-inner">
+      <a href="index.html" class="brand-link">
+        <span class="brand-dot"></span>
+        <span>Leighton Hartwell</span>
+      </a>
       <nav class="nav-links">
         <a href="index.html" class="active">Work</a>
+        <a href="https://linkedin.com/in/lhartwell007" target="_blank">LinkedIn</a>
+        <a href="https://github.com/SorcererBond007" target="_blank">GitHub</a>
         <a href="contact.html">Contact</a>
       </nav>
-      <a href="index.html" class="brand-title">Leighton Hartwell</a>
-      <div class="social-links">
-        <a href="https://linkedin.com/in/lhartwell007" target="_blank" aria-label="LinkedIn">in</a>
-        <a href="https://github.com" target="_blank" aria-label="GitHub">GH</a>
-        <a href="mailto:leightonmhartwell@gmail.com" aria-label="Email">&#9993;</a>
-      </div>
     </div>
   </header>
 
   <main class="container">
-    <div class="page-header">
+    <section class="hero-block" style="margin-bottom:36px;">
+      <span class="eyebrow">Power Systems &amp; Integration &bull; Yamaha Platforms</span>
       <h1>Auxiliary Vehicle Electronics</h1>
-      <p class="page-intro">
+      <p>
         Using the Yamaha UMAX Rally 2+2 and Drive2 platforms, I engineered isolated 12V auxiliary electrical systems across three vehicles that support high-draw lighting, audio, and dual-view camera hardware without risking starter battery depletion.
       </p>
-    </div>
+    </section>
 
-    <!-- 3-Column Metadata Strip -->
-    <div class="meta-strip">
+    <div class="spec-grid">
       <div>
-        <span class="meta-label">Platforms</span>
-        <span class="meta-value">Yamaha UMAX &amp; Drive2</span>
+        <span class="spec-label">Platforms</span>
+        <span class="spec-value">Yamaha UMAX &amp; Drive2</span>
       </div>
       <div>
-        <span class="meta-label">System</span>
-        <span class="meta-value">12V Dual-Battery</span>
+        <span class="spec-label">System</span>
+        <span class="spec-value">12V Dual-Battery</span>
       </div>
       <div>
-        <span class="meta-label">Hardware</span>
-        <span class="meta-value">VSR &amp; Fuse Block</span>
+        <span class="spec-label">Hardware</span>
+        <span class="spec-value">VSR &amp; Fuse Block</span>
       </div>
     </div>
 
     <!-- Interactive Architecture Diagram -->
     <section class="arch-wrap">
-      <div class="arch-header">
+      <div class="arch-top">
         <h2>12V Auxiliary Power &amp; Electronics Architecture</h2>
-        <span class="arch-hint">Click any block to inspect specs</span>
+        <span class="arch-hint">[ CLICK BLOCK TO INSPECT ]</span>
       </div>
 
       <div class="arch-flow">
         <div class="arch-node active" data-stage="primary">
-          <span class="node-tag">Stage 01</span>
+          <span class="node-tag">01 // PRIMARY BANK</span>
           <div class="node-title">Primary 12V &amp; Alternator</div>
           <div class="node-sub">OEM Starter Circuit</div>
         </div>
@@ -181,7 +175,7 @@
         <div class="arch-arrow">&rarr;</div>
 
         <div class="arch-node" data-stage="vsr">
-          <span class="node-tag">Stage 02</span>
+          <span class="node-tag">02 // ISOLATION</span>
           <div class="node-title">140A VSR Isolator</div>
           <div class="node-sub">Auto-Sense Charging</div>
         </div>
@@ -190,12 +184,12 @@
 
         <div class="arch-stack">
           <div class="arch-node" data-stage="battery">
-            <span class="node-tag">Stage 03A</span>
+            <span class="node-tag">03A // AUX BANK</span>
             <div class="node-title">Secondary 12V Battery</div>
             <div class="node-sub">Isolated Reserve</div>
           </div>
           <div class="arch-node" data-stage="fuse">
-            <span class="node-tag">Stage 03B</span>
+            <span class="node-tag">03B // PROTECTION</span>
             <div class="node-title">Fused Distribution Bus</div>
             <div class="node-sub">Overcurrent Protection</div>
           </div>
@@ -205,15 +199,15 @@
 
         <div class="arch-stack">
           <div class="arch-node" data-stage="lighting">
-            <span class="node-tag">Load 01</span>
+            <span class="node-tag">LOAD 01</span>
             <div class="node-title">LED Flood &amp; Chase Bars</div>
           </div>
           <div class="arch-node" data-stage="audio">
-            <span class="node-tag">Load 02</span>
+            <span class="node-tag">LOAD 02</span>
             <div class="node-title">G3 Party Bar Audio</div>
           </div>
           <div class="arch-node" data-stage="cameras">
-            <span class="node-tag">Load 03</span>
+            <span class="node-tag">LOAD 03</span>
             <div class="node-title">Dual-View Camera System</div>
           </div>
         </div>
@@ -221,52 +215,53 @@
 
       <div class="arch-inspector">
         <h3 id="insp-title">Primary 12V Starter Bank &amp; Alternator</h3>
-        <p id="insp-desc">Supplies standard vehicle ignition and OEM electronics. Isolated from high-draw auxiliary loads to guarantee reliable engine cranking.</p>
+        <p id="insp-desc">Supplies standard vehicle ignition and OEM electronics. Isolated from high-draw auxiliary loads to maintain reliable engine cranking.</p>
       </div>
     </section>
 
-    <!-- Technical Details -->
-    <section class="section-block">
-      <h2>System Architecture &amp; Engineering</h2>
+    <!-- Editorial Split Engineering Notes -->
+    <section class="case-split">
+      <div class="case-sidebar-title">01 / Engineering</div>
+      <div class="case-body">
+        <h3>Dual-Battery Power Isolation</h3>
+        <p>
+          Installed a secondary 12V accessory battery paired with a Voltage Sensitive Relay (VSR) to isolate aftermarket loads from the primary starting bank. When the engine is running, the VSR bridges both banks to charge the auxiliary battery; when parked, it disconnects automatically to prevent starter battery drain.
+        </p>
 
-      <div class="pillar">
-        <h3><span>01.</span>Dual-Battery Power Isolation</h3>
-        <p>Installed a secondary 12V accessory battery paired with a Voltage Sensitive Relay (VSR) to isolate aftermarket loads from the primary starting bank. When the engine is running, the VSR bridges both banks to charge the auxiliary battery; when parked, it disconnects automatically to prevent starter battery drain.</p>
-      </div>
+        <h3>Load Distribution &amp; Weatherproofing</h3>
+        <p>
+          Routed properly gauged power and ground runs through dedicated fuses and ignition-switched rocker panels to control the roof floodlight bar, multi-function chase bar, whip lights, underglow, and G3 Party Bar audio system. Sealed connections and under-windscreen routing protect the harness against rain and washdowns.
+        </p>
 
-      <div class="pillar">
-        <h3><span>02.</span>Load Distribution &amp; Weatherproofing</h3>
-        <p>Routed properly gauged power and ground runs through dedicated fuses and ignition-switched rocker panels to control the roof floodlight bar, multi-function chase bar, whip lights, underglow, and G3 Party Bar audio system. Sealed connections and under-windscreen routing protect the harness against rain and washdowns.</p>
-      </div>
-
-      <div class="pillar">
-        <h3><span>03.</span>Custom Aluminum Fabrication &amp; Visibility</h3>
-        <p>Fabricated custom aluminum mounting brackets to integrate a dual-view front and rear camera system alongside the forward LED light bar, positioning the sensors cleanly clear of suspension travel while routing video feeds to the cockpit display.</p>
+        <h3>Custom Aluminum Fabrication &amp; Visibility</h3>
+        <p>
+          Fabricated custom aluminum mounting brackets to integrate a dual-view front and rear camera system alongside the forward LED light bar, positioning the sensors cleanly clear of suspension travel while routing video feeds to the cockpit display.
+        </p>
       </div>
     </section>
 
-    <!-- 2x2 Gallery -->
-    <section class="section-block" style="max-width:1040px;">
-      <h2>Build &amp; Integration Gallery</h2>
+    <!-- Annotated Gallery -->
+    <section class="case-split" style="margin-bottom:0;">
+      <div class="case-sidebar-title">02 / Build Gallery</div>
       <div class="gallery-grid">
-        <div class="gallery-item" onclick="openLightbox(this)">
-          <img src="images/stock-umax.jpg" alt="Completed Yamaha UMAX Rally 2+2 build" />
-          <div class="gallery-caption"><strong>Fig 1.</strong> Stock Yamaha UMAX Rally 2+2 build for reference. </div>
+        <div class="gallery-card" onclick="openLightbox(this)">
+          <img src="images/stock-umax.jpg" alt="Stock Yamaha UMAX Rally 2+2 build" />
+          <div class="gallery-caption"><span>FIG 01</span>Stock Yamaha UMAX Rally 2+2 build for reference.</div>
         </div>
 
-        <div class="gallery-item" onclick="openLightbox(this)">
+        <div class="gallery-card" onclick="openLightbox(this)">
           <img src="images/umax-night.jpg" alt="Night lighting test of auxiliary LEDs" />
-          <div class="gallery-caption"><strong>Fig 2.</strong> Full auxiliary LED array (roof floodlight, chase bar, whips, and underglow) running on the isolated 12V bus.</div>
+          <div class="gallery-caption"><span>FIG 02</span>Full auxiliary LED array (roof floodlight, chase bar, whips, and underglow) running on the isolated 12V bus.</div>
         </div>
 
-        <div class="gallery-item" onclick="openLightbox(this)">
+        <div class="gallery-card" onclick="openLightbox(this)">
           <img src="images/cockpit-display.jpg" alt="Cockpit display and camera monitor" />
-          <div class="gallery-caption"><strong>Fig 3.</strong> Cockpit integration featuring the Admiral telemetry display and dual-view camera monitor.</div>
+          <div class="gallery-caption"><span>FIG 03</span>Cockpit integration featuring the Admiral telemetry display and dual-view camera monitor.</div>
         </div>
 
-        <div class="gallery-item" onclick="openLightbox(this)">
+        <div class="gallery-card" onclick="openLightbox(this)">
           <img src="images/front-bracket.jpg" alt="Custom aluminum camera and light bracket" />
-          <div class="gallery-caption"><strong>Fig 4.</strong> Custom-fabricated aluminum brackets securing the forward camera and auxiliary light bar.</div>
+          <div class="gallery-caption"><span>FIG 04</span>Custom-fabricated aluminum brackets securing the forward camera and auxiliary light bar.</div>
         </div>
       </div>
     </section>
@@ -277,14 +272,19 @@
   </div>
 
   <footer class="site-footer">
-    &copy; Leighton Hartwell &bull; Electrical Engineering Portfolio
+    <span>&copy; Leighton Hartwell &bull; Electrical Engineering Portfolio</span>
+    <div class="footer-links">
+      <a href="index.html">All Work</a>
+      <a href="https://linkedin.com/in/lhartwell007" target="_blank">LinkedIn</a>
+      <a href="https://github.com/SorcererBond007" target="_blank">GitHub</a>
+    </div>
   </footer>
 
   <script>
     const stages = {
       primary: {
         title: "Primary 12V Starter Bank & Alternator",
-        desc: "Supplies standard vehicle ignition and OEM electronics. Isolated from high-draw auxiliary loads to guarantee reliable engine cranking."
+        desc: "Supplies standard vehicle ignition and OEM electronics. Isolated from high-draw auxiliary loads to maintain reliable engine cranking."
       },
       vsr: {
         title: "140A Voltage Sensitive Relay (VSR)",
@@ -296,7 +296,7 @@
       },
       fuse: {
         title: "Fused Distribution Bus & Ignition Switching",
-        desc: "Centralized blade fuse block with dedicated circuit protection and ignition-switched rocker control to eliminate parasitic drain when parked."
+        desc: "Centralized blade fuse block with dedicated circuit protection and ignition-switched rocker control to minimize parasitic drain when parked."
       },
       lighting: {
         title: "High-Output LED Lighting Array",
@@ -323,8 +323,7 @@
     });
 
     function openLightbox(card) {
-      const src = card.querySelector('img').src;
-      document.getElementById('lightbox-img').src = src;
+      document.getElementById('lightbox-img').src = card.querySelector('img').src;
       document.getElementById('lightbox').classList.add('open');
     }
   </script>
