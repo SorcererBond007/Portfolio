@@ -4,110 +4,137 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Leighton Hartwell</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <div id="wrapper">
+    <div id="main">
 
-  <!-- Minimalist Monogram + Circular Social Icons -->
-  <header class="mosaic-header">
-    <a href="index.html" class="monogram" aria-label="Leighton Hartwell Home">
-      &Lambda;<span>H</span>
-    </a>
-    <div class="circle-socials">
-      <a href="https://linkedin.com/in/lhartwell007" target="_blank" aria-label="LinkedIn">in</a>
-      <a href="https://github.com/SorcererBond007" target="_blank" aria-label="GitHub">GH</a>
-      <a href="contact.html" aria-label="Contact">&#9993;</a>
-    </div>
-  </header>
-
-  <main class="mosaic-wrap">
-    <div class="mosaic-grid">
-
-      <!-- Top-Left Intro Cell -->
-      <div class="mosaic-intro">
-        <div>Hi, I’m Leighton.</div>
-        <div>I design and build things.</div>
-        <div>These are some of my projects.</div>
+      <div id="headerwrap">
+        <div id="header">
+          <a href="index.html" id="logo" aria-label="Leighton Hartwell">&Lambda;<span>H</span></a>
+          <div id="links">
+            <a href="https://linkedin.com/in/lhartwell007" target="_blank" aria-label="LinkedIn">
+              <span class="fa-stack icon"><i class="fa fa-circle-thin fa-stack-2x"></i><i class="fa fa-linkedin fa-stack-1x"></i></span>
+            </a>
+            <a href="https://github.com/SorcererBond007" target="_blank" aria-label="GitHub">
+              <span class="fa-stack icon"><i class="fa fa-circle-thin fa-stack-2x"></i><i class="fa fa-github fa-stack-1x"></i></span>
+            </a>
+            <a href="contact.html" aria-label="Contact">
+              <span class="fa-stack icon"><i class="fa fa-circle-thin fa-stack-2x"></i><i class="fa fa-envelope fa-stack-1x"></i></span>
+            </a>
+          </div>
+        </div>
       </div>
 
-      <!-- Top-Center Tile (1x1): Zenith Avionics CAD -->
-      <a href="project-zenith.html" class="tile tile-1x1 tile-contain" style="background:#EFF6FF;">
-        <img src="images/FullScaleAVBaySeeThru.PNG" alt="Zenith Rocket Avionics Bay CAD" />
-        <div class="tile-overlay">
-          <div class="tile-title">"Zenith" Avionics Bay</div>
-          <div class="tile-divider"></div>
-          <div class="tile-sub">SolidWorks avionics sled packaging &amp; 915 MHz antenna clearance</div>
-        </div>
-      </a>
+      <div id="container">
+        <div id="content">
+          <div class="grid">
 
-      <!-- Right Hero Tile (2x2): Auxiliary Vehicle Electronics -->
-      <a href="auxiliary-vehicle-electronics.html" class="tile tile-2x2">
-        <img src="images/umax-night.jpg" alt="Auxiliary Vehicle Electronics Night Test" />
-        <div class="tile-overlay">
-          <div class="tile-title">Auxiliary Vehicle Electronics</div>
-          <div class="tile-divider"></div>
-          <div class="tile-sub">Isolated dual-12V battery architecture, 140A VSR, &amp; custom camera mounts across three Yamaha vehicles</div>
-        </div>
-      </a>
+            <!-- Top-Left Intro Cell (grid_width2) -->
+            <div class="project_entry grid_width2 intro">
+              <div>
+                <p class="nowrap">Hi, I’m Leighton.</p>
+                <p class="nowrap">I design and build things.</p>
+                <p>These are some of my projects.</p>
+              </div>
+            </div>
 
-      <!-- Row 2 Left (1x1): Baja SAE Electrical -->
-      <a href="#" class="tile tile-1x1">
-        <div class="tile-graphic" style="background:#FAF8E8; color:#222222;">
-          <span style="color:#EF4747; font-size:11px; margin-bottom:6px;">03 // EMBEDDED</span>
-          <span>Baja SAE</span>
-        </div>
-        <div class="tile-overlay">
-          <div class="tile-title">Baja SAE Electrical</div>
-          <div class="tile-divider"></div>
-          <div class="tile-sub">Multisim brake circuit &amp; Arduino C++ UART GPS speedometer</div>
-        </div>
-      </a>
+            <!-- 1x1 Tile: Zenith Avionics CAD -->
+            <div class="project_entry">
+              <a href="project-zenith.html">
+                <div class="project_thumb thumb-contain" style="background-color: #EFF6FF; background-image: url('images/FullScaleAVBaySeeThru.PNG');"></div>
+                <div class="caption">
+                  <h4>"Zenith" Avionics Bay</h4>
+                  <p>SolidWorks avionics bay modeling &amp; 915 MHz antenna clearance optimization</p>
+                </div>
+              </a>
+            </div>
 
-      <!-- Row 2 Center (1x1): Silicdyne Fluctus Telemetry -->
-      <a href="project-zenith.html" class="tile tile-1x1 tile-contain" style="background:#FFFFFF; border:1px solid #EAEAEA;">
-        <img src="images/fluctus.jpg" alt="Silicdyne Fluctus Flight Computer" />
-        <div class="tile-overlay">
-          <div class="tile-title">915 MHz LoRa Telemetry</div>
-          <div class="tile-divider"></div>
-          <div class="tile-sub">4,800 ft range validation &amp; RF interference mitigation for NASA Student Launch</div>
-        </div>
-      </a>
+            <!-- 2x2 Hero Tile: Auxiliary Vehicle Electronics -->
+            <div class="project_entry grid_width2 grid_height2">
+              <a href="auxiliary-vehicle-electronics.html">
+                <div class="project_thumb" style="background-image: url('images/umax-night.jpg');"></div>
+                <div class="caption">
+                  <h4>Auxiliary Vehicle Electronics</h4>
+                  <p>Isolated dual-12V battery architecture, VSR charging, &amp; custom camera mounts across three Yamaha vehicles</p>
+                </div>
+              </a>
+            </div>
 
-      <!-- Row 3 Left (1x1): Amateur Radio Transceiver -->
-      <a href="#" class="tile tile-1x1">
-        <div class="tile-graphic" style="background:#5C6F68; color:#D9F99D;">
-          <span style="font-size:11px; opacity:0.85; margin-bottom:6px;">RF // FCC TECH</span>
-          <span>Ham Transceiver</span>
-        </div>
-        <div class="tile-overlay">
-          <div class="tile-title">Amateur Radio Transceiver</div>
-          <div class="tile-divider"></div>
-          <div class="tile-sub">Scratch-built PCB transceiver &amp; RF soldering project</div>
-        </div>
-      </a>
+            <!-- 1x1 Tile: Baja SAE -->
+            <div class="project_entry">
+              <a href="#">
+                <div class="project_thumb thumb-graphic" style="background-color: #FAF8E8; color: #222222;">
+                  <span class="graphic-sub">EMBEDDED // C++</span>
+                  <span class="graphic-main">Baja SAE</span>
+                </div>
+                <div class="caption">
+                  <h4>Baja SAE Electrical Subsystem</h4>
+                  <p>Multisim brake light circuit design &amp; Arduino UART GPS speedometer</p>
+                </div>
+              </a>
+            </div>
 
-      <!-- Row 3 Center-Left (1x1): Custom Aluminum Fabrication -->
-      <a href="auxiliary-vehicle-electronics.html" class="tile tile-1x1">
-        <img src="images/front-bracket.jpg" alt="Custom Aluminum Camera and Light Bracket" />
-        <div class="tile-overlay">
-          <div class="tile-title">Dual-View Camera Mounts</div>
-          <div class="tile-divider"></div>
-          <div class="tile-sub">Custom-fabricated aluminum brackets &amp; auxiliary light bar integration</div>
-        </div>
-      </a>
+            <!-- 1x1 Tile: Silicdyne Fluctus -->
+            <div class="project_entry">
+              <a href="project-zenith.html">
+                <div class="project_thumb thumb-contain" style="background-color: #FFFFFF; background-image: url('images/fluctus.jpg');"></div>
+                <div class="caption">
+                  <h4>915 MHz LoRa Telemetry</h4>
+                  <p>4,800 ft range validation &amp; RF interference mitigation for NASA Student Launch</p>
+                </div>
+              </a>
+            </div>
 
-      <!-- Row 3 Right (2x1): NASA Student Launch "Anomaly" Vehicle -->
-      <a href="project-zenith.html" class="tile tile-2x1">
-        <img src="images/RocketGroupPhoto.jpg" alt="NASA Student Launch Rocket Team" />
-        <div class="tile-overlay">
-          <div class="tile-title">NASA Student Launch</div>
-          <div class="tile-divider"></div>
-          <div class="tile-sub">FAMU-FSU AIAA avionics integration &amp; ground station telemetry testing</div>
+            <!-- 1x1 Tile: Amateur Radio -->
+            <div class="project_entry">
+              <a href="#">
+                <div class="project_thumb thumb-graphic" style="background-color: #5C6F68; color: #D9F99D;">
+                  <span class="graphic-sub">RF // FCC TECH</span>
+                  <span class="graphic-main">Ham Radio</span>
+                </div>
+                <div class="caption">
+                  <h4>Amateur Radio Transceiver</h4>
+                  <p>Scratch-built PCB transceiver &amp; RF soldering build</p>
+                </div>
+              </a>
+            </div>
+
+            <!-- 1x1 Tile: Custom Aluminum Brackets -->
+            <div class="project_entry">
+              <a href="auxiliary-vehicle-electronics.html">
+                <div class="project_thumb" style="background-image: url('images/front-bracket.jpg');"></div>
+                <div class="caption">
+                  <h4>Dual-View Camera Mounts</h4>
+                  <p>Custom-fabricated aluminum brackets &amp; auxiliary light bar integration</p>
+                </div>
+              </a>
+            </div>
+
+            <!-- 2x1 Wide Tile: NASA Student Launch -->
+            <div class="project_entry grid_width2">
+              <a href="project-zenith.html">
+                <div class="project_thumb" style="background-image: url('images/RocketGroupPhoto.jpg');"></div>
+                <div class="caption">
+                  <h4>NASA Student Launch</h4>
+                  <p>Project Zenith avionics integration &amp; SteadyBlue ground station validation</p>
+                </div>
+              </a>
+            </div>
+
+          </div>
         </div>
-      </a>
+      </div>
+
+      <div id="footerwrap">
+        <div id="footer">
+          &copy; Leighton Hartwell
+        </div>
+      </div>
 
     </div>
-  </main>
-
+  </div>
 </body>
 </html>
