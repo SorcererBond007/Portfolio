@@ -63,7 +63,7 @@ body {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: center 25%; /* keeps my head framed appropriately */
+    object-position: center 70%; /* keeps my head framed appropriately */
 }
 
 .hero::after {
