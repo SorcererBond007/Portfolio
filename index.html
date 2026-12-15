@@ -1,140 +1,75 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Leighton Hartwell</title>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  <div id="wrapper">
-    <div id="main">
-
-      <div id="headerwrap">
-        <div id="header">
-          <a href="index.html" id="logo" aria-label="Leighton Hartwell">&Lambda;<span>H</span></a>
-          <div id="links">
-            <a href="https://linkedin.com/in/lhartwell007" target="_blank" aria-label="LinkedIn">
-              <span class="fa-stack icon"><i class="fa fa-circle-thin fa-stack-2x"></i><i class="fa fa-linkedin fa-stack-1x"></i></span>
+<html>
+    <head>
+        <title>Leighton Hartwell</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <header class="topbar">
+            <div class="nav-right">
+                <a href="https://linkedin.com/in/lhartwell007" target="_blank" rel="noopener">
+                    <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+                        <circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                        <path fill="currentColor" d="M8.6 10.3v5.7H6.8v-5.7h1.8zm.1-2c0 .6-.4 1-1 1s-1-.4-1-1 .4-1 1-1 1 .4 1 1zm8.5 4.4v3.3h-1.8v-3c0-.8-.3-1.3-1-1.3-.5 0-.9.4-1 .7-.1.1-.1.3-.1.5v3.1h-1.8v-5.7h1.7v.8c.2-.4.7-.9 1.7-.9 1.2 0 2.3.8 2.3 2.5z"/>
+                    </svg>
+                </a>
+                <a href="assets/resume.pdf" target="_blank" rel="noopener">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                        <polyline points="14 2 14 8 20 8"/>
+                        <line x1="8" y1="13" x2="16" y2="13"/>
+                        <line x1="8" y1="17" x2="13" y2="17"/>
+                    </svg>
+                </a>
+            </div>
+        </header>
+        <section class="hero">
+            <img src="assets/about.jpeg" alt="This is me!">
+            <div class="hero-content">
+                <h1>Hi, I'm Leighton Hartwell!</h1>
+            </div>
+        </section>
+        <div class="grid">
+            <a href="#zenith" class="projects" data-project="zenith">
+                <img src="assets/AVBayAssembly.PNG" alt="ALT HERE">
+                <div class="grid-overlay">
+                    <h3>"Zenith" Rocket</h3>
+                    <p>Avionics bay for a NASA Student Launch Challenge rocket</p>
+                </div>
             </a>
-            <a href="https://github.com/SorcererBond007" target="_blank" aria-label="GitHub">
-              <span class="fa-stack icon"><i class="fa fa-circle-thin fa-stack-2x"></i><i class="fa fa-github fa-stack-1x"></i></span>
-            </a>
-            <a href="contact.html" aria-label="Contact">
-              <span class="fa-stack icon"><i class="fa fa-circle-thin fa-stack-2x"></i><i class="fa fa-envelope fa-stack-1x"></i></span>
-            </a>
-          </div>
+            <!-- Template
+            <a href="NAMEHERE.html" class="projects" data-project="idhere">
+                <img src="SOURCEHERE" alt="ALT HERE">
+                <div class="grid-overlay">
+                    <h3>NAME HERE</h3>
+                    <p>DESC HERE</p>
+                </div>
+            </a>-->
         </div>
-      </div>
-
-      <div id="container">
-        <div id="content">
-          <div class="grid">
-
-            <!-- Top-Left Intro Cell (grid_width2) -->
-            <div class="project_entry grid_width2 intro">
-              <div>
-                <p class="nowrap">Hi, I’m Leighton.</p>
-                <p class="nowrap">I design and build things.</p>
-                <p>These are some of my projects.</p>
-              </div>
-            </div>
-
-            <!-- 1x1 Tile: Zenith Avionics CAD -->
-            <div class="project_entry">
-              <a href="project-zenith.html">
-                <div class="project_thumb thumb-contain" style="background-color: #EFF6FF; background-image: url('images/FullScaleAVBaySeeThru.PNG');"></div>
-                <div class="caption">
-                  <h4>"Zenith" Avionics Bay</h4>
-                  <p>SolidWorks avionics bay modeling &amp; 915 MHz antenna clearance optimization</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 2x2 Hero Tile: Auxiliary Vehicle Electronics -->
-            <div class="project_entry grid_width2 grid_height2">
-              <a href="auxiliary-vehicle-electronics.html">
-                <div class="project_thumb" style="background-image: url('images/umax-night.jpg');"></div>
-                <div class="caption">
-                  <h4>Auxiliary Vehicle Electronics</h4>
-                  <p>Isolated dual-12V battery architecture, VSR charging, &amp; custom camera mounts across three Yamaha vehicles</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 1x1 Tile: Baja SAE -->
-            <div class="project_entry">
-              <a href="#">
-                <div class="project_thumb thumb-graphic" style="background-color: #FAF8E8; color: #222222;">
-                  <span class="graphic-sub">EMBEDDED // C++</span>
-                  <span class="graphic-main">Baja SAE</span>
-                </div>
-                <div class="caption">
-                  <h4>Baja SAE Electrical Subsystem</h4>
-                  <p>Multisim brake light circuit design &amp; Arduino UART GPS speedometer</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 1x1 Tile: Silicdyne Fluctus -->
-            <div class="project_entry">
-              <a href="project-zenith.html">
-                <div class="project_thumb thumb-contain" style="background-color: #FFFFFF; background-image: url('images/fluctus.jpg');"></div>
-                <div class="caption">
-                  <h4>915 MHz LoRa Telemetry</h4>
-                  <p>4,800 ft range validation &amp; RF interference mitigation for NASA Student Launch</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 1x1 Tile: Amateur Radio -->
-            <div class="project_entry">
-              <a href="#">
-                <div class="project_thumb thumb-graphic" style="background-color: #5C6F68; color: #D9F99D;">
-                  <span class="graphic-sub">RF // FCC TECH</span>
-                  <span class="graphic-main">Ham Radio</span>
-                </div>
-                <div class="caption">
-                  <h4>Amateur Radio Transceiver</h4>
-                  <p>Scratch-built PCB transceiver &amp; RF soldering build</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 1x1 Tile: Custom Aluminum Brackets -->
-            <div class="project_entry">
-              <a href="auxiliary-vehicle-electronics.html">
-                <div class="project_thumb" style="background-image: url('images/front-bracket.jpg');"></div>
-                <div class="caption">
-                  <h4>Dual-View Camera Mounts</h4>
-                  <p>Custom-fabricated aluminum brackets &amp; auxiliary light bar integration</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 2x1 Wide Tile: NASA Student Launch -->
-            <div class="project_entry grid_width2">
-              <a href="project-zenith.html">
-                <div class="project_thumb" style="background-image: url('images/RocketGroupPhoto.jpg');"></div>
-                <div class="caption">
-                  <h4>NASA Student Launch</h4>
-                  <p>Project Zenith avionics integration &amp; SteadyBlue ground station validation</p>
-                </div>
-              </a>
-            </div>
-
-          </div>
+        <div id="project-modal" class="project-modal" aria-hidden="true" role="dialog" aria-modal="true">
+            <button id="modal-close" class="modal-close" aria-label="Close project">&times;</button>
+            <article id="modal-body" class="modal-body"></article>
         </div>
-      </div>
 
-      <div id="footerwrap">
-        <div id="footer">
-          &copy; Leighton Hartwell
-        </div>
-      </div>
+        <!-- Project Templates -->
+        <template id="zenith">
+            <h2>"Zenith" Avionics Bay</h2>
+            <p class="project-meta">2025-2026</p>
 
-    </div>
-  </div>
-</body>
+            <div class="project-content">
+                <img src="assets/AVBayAssembly.PNG" alt="Avionics Bay" class="float-img">
+                <p>
+                   NASA Student Launch challenges collegiate teams to "design, build, test and launch a high-powered rocket carrying a scientific engineering payload." I integrated the Silicdyne Fluctus flight computer and SteadyBlue ground station architecture into the rocket's avionics bay.  
+                </p>
+                <h3>Features</h3>
+                <ul>
+                    <li>915 MHz LoRa telemetry</li>
+                </ul>
+            </div>
+        </template>
+
+        <script src="script.js"></script>
+    </body>
 </html>
