@@ -282,6 +282,28 @@ body {
     margin-bottom: 0.45rem;
 }
 
+.modal-body .img-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin: 1rem 0 1.5rem;
+}
+
+.modal-body .img-row img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 4px;
+    display: block;
+}
+
+/* Stack vertically on narrow mobile screens */
+@media (max-width: 650px) {
+    .modal-body .img-row {
+        grid-template-columns: 1fr;
+    }
+}
+
 @media (max-width: 650px) {
     .modal-body .float-img {
         float: none;
